@@ -1,5 +1,3 @@
-# Negotiated Rates
-
 ## UPS
 
 For UPS you need to provide `ShipperNumber` in the constructor and set the `UseNegotiatedRates` field (default `timeout` value is 10 and `serviceDescription` can be an empty string):
