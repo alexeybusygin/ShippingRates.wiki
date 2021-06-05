@@ -1,1 +1,1 @@
-[https://github.com/alexeybusygin/ShippingRates/wiki/Negotiated-Rates](Negotiated Rates)
+* [Negotiated Rates](https://github.com/alexeybusygin/ShippingRates/wiki/Negotiated-Rates)
