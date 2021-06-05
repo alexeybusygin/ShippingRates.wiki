@@ -1,0 +1,1 @@
+[https://github.com/alexeybusygin/ShippingRates/wiki/Negotiated-Rates](Negotiated Rates)
