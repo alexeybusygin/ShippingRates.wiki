@@ -3,9 +3,8 @@ USPS Special Services can be requested using `USPSProviderConfiguration.SpecialS
 ```
     using ShippingRates.ShippingProviders.USPS;
 
-    var configuration = new USPSProviderConfiguration()
+    var configuration = new USPSProviderConfiguration(userId: "xxxx")
     {
-        UserId = xxxx,
         Service = Services.Library,
         SpecialServices = new SpecialServices[] { SpecialServices.SpecialHandlingFragile }
     };
