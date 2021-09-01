@@ -1,6 +1,6 @@
 USPS Special Services can be requested using `USPSProviderConfiguration.SpecialServices` field:
 
-```
+```CSHARP
     using ShippingRates.ShippingProviders.USPS;
 
     var configuration = new USPSProviderConfiguration(userId: "xxxx")
@@ -21,7 +21,7 @@ The following special services will be applied automatically to the rates reques
 
 ### Special Services List
 
-```
+```CSHARP
     public enum SpecialServices
     {
         Insurance = 100,
