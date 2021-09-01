@@ -5,7 +5,12 @@ Service providers need some setup to return negotiated rates.
 For FedEx you need to set the `UseNegotiatedRates` flag:
 
 ```CSHARP
-    rateManager.AddProvider(new FedExProvider(fedexKey, fedexPassword, fedexAccountNumber, fedexMeterNumber, fedexUseProduction)
+    rateManager.AddProvider(new FedExProvider(
+        fedexKey,
+        fedexPassword,
+        fedexAccountNumber,
+        fedexMeterNumber,
+        fedexUseProduction)
     {
         UseNegotiatedRates = true
     });
