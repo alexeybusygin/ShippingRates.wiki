@@ -55,6 +55,7 @@ The following special services will be applied automatically to the rates reques
         InsuranceRestrictDeliveryBulkOnly = 180,
         ScanRetention = 181,
         ScanSignatureRetention = 182,
+        [Obsolete("Effective July 10, 2022, USPS will eliminate Special Handling - Fragile")]
         SpecialHandlingFragile = 190
     }
 ```
