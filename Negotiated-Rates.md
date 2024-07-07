@@ -2,7 +2,7 @@ Service providers need some setup to return negotiated rates.
 
 ## FedEx
 
-For FedEx you need to set the `UseNegotiatedRates` flag:
+For FedEx, you need to set the `UseNegotiatedRates` flag:
 
 ```CSHARP
     rateManager.AddProvider(new FedExProvider(
@@ -18,19 +18,17 @@ For FedEx you need to set the `UseNegotiatedRates` flag:
 
 ## UPS
 
-For UPS you need to provide `ShipperNumber` in the constructor and set the `UseNegotiatedRates` flag (default `timeout` value is 10 and `serviceDescription` can be an empty string):
+For UPS, you need to set the `UseNegotiatedRates` flag. Please pay attention that according to UPS documentation, only shippers approved to ship using negotiated rates can use negotiated rates.
 
 ```CSHARP
-    rateManager.AddProvider(new UPSProvider(
-        upsLicenseNumber,
-        upsUserId,
-        upsPassword,
-        timeout,
-        serviceDescription,
-        shipperNumber: "111")
+    rateManager.AddProvider(new UPSProvider(new UPSProviderConfiguration()
     {
+        ClientId = upsClientId,
+        ClientSecret = upsClientSecret,
+        AccountNumber = upsAccountNumber,
+        UseProduction = upsUseProduction,
         UseNegotiatedRates = true
-    });
+    }));
 ```
 
 ## DHL
