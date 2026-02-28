@@ -1,3 +1,4 @@
+* [Breaking Changes](https://github.com/alexeybusygin/ShippingRates/wiki/Breaking-Changes)
 * [HttpClient lifecycle](https://github.com/alexeybusygin/ShippingRates/wiki/HttpClient-lifecycle)
 * [Negotiated Rates](https://github.com/alexeybusygin/ShippingRates/wiki/Negotiated-Rates)
 * [Logging](https://github.com/alexeybusygin/ShippingRates/wiki/Logging)
